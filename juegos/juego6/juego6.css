@@ -1,0 +1,121 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #e6f7ff;
+    padding: 2rem;
+    text-align: center;
+  }
+  
+  header {
+    margin-bottom: 2rem;
+  }
+  
+  #input-text {
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+    border: 2px solid #6200ee;
+    border-radius: 8px;
+    width: 300px;
+    margin-top: 1rem;
+  }
+  
+  #event-box {
+    position: fixed;
+    top: 1rem;
+    left: 1rem;
+    width: 300px;
+    max-height: 80vh;
+    overflow-y: auto;
+    background: #ffffff;
+    border: 2px solid #007acc;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    text-align: left;
+  }
+  
+  #event-box h3 {
+    margin-bottom: 0.5rem;
+    color: #007acc;
+    font-size: 1.1rem;
+  }
+  
+  #event-list {
+    list-style: none;
+    padding-left: 0;
+    font-size: 0.95rem;
+    max-height: 65vh;
+  }
+  
+  #event-list li {
+    margin-bottom: 0.4rem;
+    animation: fadeIn 0.3s ease;
+  }
+
+  /* Tema oscuro */
+.dark-mode {
+    background: #121212;
+    color: white;
+  }
+  
+  .dark-mode #event-box {
+    background: #1e1e1e;
+    border-color: #00bcd4;
+  }
+  
+  .dark-mode #input-text {
+    background: #222;
+    color: white;
+    border-color: #00bcd4;
+  }
+  
+  /* Animaciones por evento */
+  .flash-click {
+    animation: flashClick 0.3s;
+  }
+  
+  @keyframes flashClick {
+    from { background-color: #ffeaa7; }
+    to { background-color: inherit; }
+  }
+  
+  .glow-key {
+    box-shadow: 0 0 15px 3px #00e676;
+  }
+  
+  .vibrate-resize {
+    animation: vibrate 0.2s ease-in-out;
+  }
+  
+  @keyframes vibrate {
+    0% { transform: translate(0px, 0px); }
+    25% { transform: translate(2px, -2px); }
+    50% { transform: translate(-2px, 2px); }
+    75% { transform: translate(2px, 2px); }
+    100% { transform: translate(0px, 0px); }
+  }
+  
+  .scroll-slide {
+    animation: slideEffect 0.3s;
+  }
+  
+  @keyframes slideEffect {
+    from { transform: translateY(5px); }
+    to { transform: translateY(0); }
+  }
+  
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateX(-10px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  
+  .btn-volver {
+    display: inline-block;
+    margin-top: 1rem;
+    background: #6200ee;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+  

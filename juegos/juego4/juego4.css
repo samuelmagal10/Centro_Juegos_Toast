@@ -1,0 +1,83 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f9f9f9;
+    text-align: center;
+    padding: 2rem;
+  }
+  
+  header {
+    margin-bottom: 1rem;
+  }
+  
+  #instructions {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+  }
+  
+  #click-btn {
+    font-size: 2rem;
+    padding: 2rem 3rem;
+    margin: 1rem;
+    background-color: #ff4081;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.1s;
+  }
+  
+  #click-btn:active {
+    transform: scale(1.05);
+  }
+  
+  #count, #timer {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+  }
+  
+  #start-btn {
+    font-size: 1rem;
+    padding: 0.7rem 1.2rem;
+    margin-top: 1.5rem;
+    background-color: #6200ee;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+  }
+  
+  .btn-volver {
+    display: inline-block;
+    margin-top: 1rem;
+    background: #6200ee;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+  }
+  
+  #toast-container {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    z-index: 1000;
+  }
+  
+  .toast {
+    background-color: #333;
+    color: white;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    opacity: 0.9;
+    animation: fadeOut 3s forwards;
+  }
+  
+  @keyframes fadeOut {
+    0% { opacity: 0.9; }
+    70% { opacity: 0.9; }
+    100% { opacity: 0; transform: translateY(-10px); }
+  }
+  
